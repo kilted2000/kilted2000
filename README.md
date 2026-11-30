@@ -11,7 +11,7 @@
  
 -  Ask to me **how I can use my code, AI and design skills to help solve problems to make your life easier** 
 
--  Lets Chat!: **richardlwhittington@gmail.com**
+-  Lets Talk!: **richardlwhittington@gmail.com**
 
 -  Fun fact **So far I've been to 4 out of the 7 continents! Only Africa, Australia, and Antarctica to go!**
 
