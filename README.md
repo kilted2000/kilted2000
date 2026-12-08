@@ -5,7 +5,7 @@
 <h3 align="center">A Software Developer</h3> 
 <!-- <h1 align="center">const richardWhittington = Software Engineer;</h1> -->
 
--  I am always **thinking about how to use tech to bring people together**
+-  I am always **thinking about how to use tech to bring people together IRL**
 
 -  Check out more of my projects at [https://richardwhittingtondev.com](https://richardwhittingtondev.com) or [http://901-technologies.com](http://901-technologies.com)
  
