@@ -9,7 +9,7 @@
 
 -  Check out more of my projects at [https://richardwhittingtondev.com](https://richardwhittingtondev.com) or [http://901-technologies.com](http://901-technologies.com)
  
--  Ask to me **how I can use my coding, AI and design skills to help solve the problems that are making your life harder** 
+-  Ask to me **how I can use my coding and AI to help solve the problems that are making your life harder** 
 
 -  Lets Talk!: **richardlwhittington@gmail.com**
 
