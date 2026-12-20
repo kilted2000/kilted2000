@@ -11,7 +11,7 @@
  
 -  Ask to me **how I use my coding, system design and AI to help solve the problems that are making your life harder** 
 
--  Lets Talk!: **richardlwhittington@gmail.com or richard@901-technologies.com**
+-  Lets Talk!: **richardlwhittington@gmail.com or richard@901-technologies.co.uk**
 
 -  Fun fact **I've been to 4 out of the 7 continents! Only Africa, Australia, and Antarctica to go!**
 
