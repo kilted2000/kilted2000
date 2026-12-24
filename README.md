@@ -7,7 +7,7 @@
 
 -  I am always **thinking about how using technology to bring people together**
 
--  Check out more of my projects at [https://richardwhittingtondev.com](https://richardwhittingtondev.com) or [http://901-technologies.com](http://901-technologies.com)
+-  Check out my projects at [https://richardwhittingtondev.com](https://richardwhittingtondev.com) or [http://901-technologies.com](http://901-technologies.com)
  
 -  Ask to me **how I use my coding, system design and AI to help solve the problems that are making your life harder** 
 
