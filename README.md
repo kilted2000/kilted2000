@@ -13,7 +13,7 @@
 
 -  Lets Talk!: **richardlwhittington@gmail.com or richard@901-technologies.com**
 
--  Fun fact **I've been to 4 out of the 7 continents! Only Africa, Australia, and Antarctica to go!**
+-  Fun fact **I've been to 4 out of the 7 continents! I only have Africa, Australia, and Antarctica to go!**
 
 <h3 align="center">Let's Chat!:</h3>
 <p align="center">
