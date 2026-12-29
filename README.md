@@ -3,7 +3,7 @@
 
 <h1 align="center">Hi, my name is Richard Whittington</h1>
 <h3 align="center">A Software Developer</h3> 
-<h2 align="center" style={color= blue;}>const richardWhittington = Software Engineer;</h2> 
+<h2 align="center" style={color:blue;}>const richardWhittington = Software Engineer;</h2> 
 
 -  I am always **thinking about how using technology to bring people together**
 
